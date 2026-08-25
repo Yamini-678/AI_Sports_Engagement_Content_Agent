@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cricket_001",
+    "sport": "Cricket",
+    "topic": "World Cup",
+    "fact": "Australia won the 2023 ICC Men's Cricket World Cup by defeating India in the final.",
+    "source": "ICC Cricket World Cup 2023"
+  },
+  {
+    "id": "cricket_002",
+    "sport": "Cricket",
+    "topic": "World Cup",
+    "fact": "Virat Kohli was the leading run scorer in the 2023 ICC Men's Cricket World Cup.",
+    "source": "ICC Cricket World Cup 2023"
+  },
+  {
+    "id": "cricket_003",
+    "sport": "Cricket",
+    "topic": "World Cup",
+    "fact": "Virat Kohli scored 765 runs during the 2023 ICC Men's Cricket World Cup.",
+    "source": "ICC Cricket World Cup 2023"
+  },
+  {
+    "id": "cricket_004",
+    "sport": "Cricket",
+    "topic": "History",
+    "fact": "The first men's Cricket World Cup was held in England in 1975.",
+    "source": "ICC Cricket World Cup history"
+  },
+  {
+    "id": "cricket_005",
+    "sport": "Cricket",
+    "topic": "Rules",
+    "fact": "A cricket team has eleven players on the field when fielding.",
+    "source": "Laws of Cricket"
+  },
+  {
+    "id": "football_001",
+    "sport": "Football",
+    "topic": "World Cup",
+    "fact": "Brazil has won the FIFA World Cup five times.",
+    "source": "FIFA World Cup history"
+  },
+  {
+    "id": "football_002",
+    "sport": "Football",
+    "topic": "World Cup",
+    "fact": "Argentina won the 2022 FIFA World Cup by defeating France in the final.",
+    "source": "FIFA World Cup 2022"
+  },
+  {
+    "id": "football_003",
+    "sport": "Football",
+    "topic": "World Cup",
+    "fact": "Lionel Messi won the Golden Ball award at the 2022 FIFA World Cup.",
+    "source": "FIFA World Cup 2022"
+  },
+  {
+    "id": "football_004",
+    "sport": "Football",
+    "topic": "History",
+    "fact": "The first FIFA World Cup was held in Uruguay in 1930.",
+    "source": "FIFA World Cup history"
+  },
+  {
+    "id": "tennis_001",
+    "sport": "Tennis",
+    "topic": "Grand Slam",
+    "fact": "The four Grand Slam tennis tournaments are the Australian Open, French Open, Wimbledon and US Open.",
+    "source": "Grand Slam tennis"
+  },
+  {
+    "id": "tennis_002",
+    "sport": "Tennis",
+    "topic": "Grand Slam",
+    "fact": "Wimbledon is played on grass courts.",
+    "source": "Wimbledon"
+  },
+  {
+    "id": "badminton_001",
+    "sport": "Badminton",
+    "topic": "Rules",
+    "fact": "A badminton match is generally played as the best of three games, with each game normally played to 21 points.",
+    "source": "BWF Laws of Badminton"
+  },
+  {
+    "id": "basketball_001",
+    "sport": "Basketball",
+    "topic": "Rules",
+    "fact": "A basketball team has five players on the court at one time.",
+    "source": "FIBA basketball rules"
+  }
+]
