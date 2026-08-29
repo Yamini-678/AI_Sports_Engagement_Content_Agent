@@ -89,7 +89,7 @@ By grounding generation in **Retrieval-Augmented Generation (RAG)**, StapuBox av
 
  🧩 Deterministic JSON Schemas: Leverages Pydantic to guarantee zero schema drift for downstream UI components.
 
- 📱 Social Format Presets: Built-in formatters generate ready-to-publish copy with hooks, emojis, and hashtags.
+
 
 
 🧰 Tech Stack
