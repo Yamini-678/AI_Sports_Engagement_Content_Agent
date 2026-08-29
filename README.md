@@ -37,7 +37,6 @@ By grounding generation in **Retrieval-Augmented Generation (RAG)**, StapuBox av
 | :--- | :--- |
 | **Manual Research & Fact-Checking** | Real-time hybrid search (ChromaDB + Tavily Web Intelligence). |
 | **LLM Hallucinations on Stats** | Strict RAG context grounding before passing prompts to Gemini. |
-| **Formatting Overhead** | Direct-to-format export tailored for Instagram, X, and web cards. |
 | **Unpredictable AI Output** | End-to-end data validation enforced via **Pydantic** schemas. |
 
 ---
