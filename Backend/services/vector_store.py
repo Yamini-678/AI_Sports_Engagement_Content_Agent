@@ -13,11 +13,8 @@ class SportVectorStore:
         db_path=None,
     ):
 
-        # Project root:
-        # StapuBox/
         PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
-        # Always use the same database
         if db_path is None:
             db_path = PROJECT_ROOT / "chroma_db"
 

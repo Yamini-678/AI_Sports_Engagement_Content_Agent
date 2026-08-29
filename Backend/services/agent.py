@@ -24,10 +24,6 @@ class SportsAgent:
             top_k=top_k,
         )
 
-    # --------------------------------------------------
-    # WEB SEARCH
-    # --------------------------------------------------
-
     def retrieve_recent(
         self,
         query: str,
@@ -41,9 +37,6 @@ class SportsAgent:
             max_results=max_results,
         )
 
-    # --------------------------------------------------
-    # FORMAT CHROMADB RESULTS
-    # --------------------------------------------------
 
     def _format_chroma_context(self, results):
 
@@ -75,9 +68,6 @@ class SportsAgent:
                 seen_sources.add(source)
 
         return "\n\n".join(context), sources
-        # --------------------------------------------------
-        # FORMAT WEB RESULTS
-        # --------------------------------------------------
 
     def _format_web_context(self, results):
 
@@ -107,10 +97,7 @@ class SportsAgent:
                 seen_urls.add(url)
 
         return "\n\n".join(context), sources
-    # --------------------------------------------------
-    # MAIN AGENT
-    # --------------------------------------------------
-    
+  
     def _generate(
         self,
         content_type: str,
@@ -175,9 +162,6 @@ class SportsAgent:
 
         query = f"{sport} {topic}"
 
-        # ----------------------------------------------
-        # SELECT RETRIEVAL TOOL
-        # ----------------------------------------------
 
         if recent:
 
@@ -209,19 +193,12 @@ class SportsAgent:
 
             retrieval_mode = "chromadb"
 
-        # ----------------------------------------------
-        # CHECK EVIDENCE
-        # ----------------------------------------------
-
         if not context.strip():
 
             raise ValueError(
                 "No supporting evidence was found."
             )
 
-        # ----------------------------------------------
-        # GENERATE CONTENT
-        # ----------------------------------------------
 
         result = self._generate(
             content_type=content_type,
@@ -229,10 +206,6 @@ class SportsAgent:
             topic=topic,
             context=context,
         )
-
-        # ----------------------------------------------
-        # RETURN
-        # ----------------------------------------------
 
         return {
             "item": result.model_dump(),
